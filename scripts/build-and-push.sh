@@ -2,7 +2,7 @@
 
 set -e
 
-REGISTRY="registry.rsft.co"
+REGISTRY="registry.infra.radsoft.tech"
 PROJECT="bluerelief"
 VERSION="${1:-latest}"
 
