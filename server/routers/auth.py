@@ -3,7 +3,8 @@ from authlib.integrations.starlette_client import OAuth
 from starlette.config import Config
 from starlette.responses import RedirectResponse
 from fastapi.responses import JSONResponse
-from jose import JWTError, jwt, ExpiredSignatureError
+import jwt
+from jwt import ExpiredSignatureError, InvalidTokenError
 from datetime import datetime, timedelta
 import traceback
 import requests
@@ -124,7 +125,7 @@ def get_current_user(token: str = Cookie(None)):
         # Specifically handle expired tokens
         traceback.print_exc()
         raise HTTPException(status_code=status.HTTP_401_UNAUTHORIZED, detail="Session expired. Please login again.")
-    except JWTError:
+    except InvalidTokenError:
         # Handle other JWT-related errors
         traceback.print_exc()
         raise credentials_exception
