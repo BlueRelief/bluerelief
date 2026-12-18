@@ -1,3 +1,9 @@
 overrides:
   next>postcss: ^8.5.18
   lodash-es: ^4.18.1
+
+# pnpm 11+ fails the install on unreviewed build scripts; these only fetch
+# native binaries the lockfile already installs
+allowBuilds:
+  "@tailwindcss/oxide": false
+  unrs-resolver: false

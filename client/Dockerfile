@@ -4,7 +4,7 @@ FROM node:24-alpine
 WORKDIR /app
 
 # Install pnpm
-RUN npm install -g pnpm
+RUN npm install -g pnpm@12
 
 # Copy only package files first for better caching
 COPY package.json pnpm-lock.yaml pnpm-workspace.yaml ./
