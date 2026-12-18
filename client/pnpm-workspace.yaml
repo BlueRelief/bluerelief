@@ -1,0 +1,3 @@
+overrides:
+  next>postcss: ^8.5.18
+  lodash-es: ^4.18.1
