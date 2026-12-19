@@ -9,7 +9,7 @@ permissions:
   contents: write
 
 env:
-  REGISTRY: registry.rsft.co
+  REGISTRY: registry.infra.radsoft.tech
   BACKEND_IMAGE: bluerelief/backend
   FRONTEND_IMAGE: bluerelief/frontend
   EMAIL_SERVICE_IMAGE: bluerelief/email-service
